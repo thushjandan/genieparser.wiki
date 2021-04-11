@@ -1,1 +1,1 @@
-Welcome to the custom WOrldskills genieparser wiki!
+Welcome to the custom WorldSkills genieparser wiki!
