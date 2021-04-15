@@ -1,4 +1,4 @@
-work in progress by Thush
+**DONE**
 ```
 lon1-dsw#show ipv6 eigrp interfaces detail 
 EIGRP-IPv6 VR(worldskills) Address-Family Interfaces for AS(100)
