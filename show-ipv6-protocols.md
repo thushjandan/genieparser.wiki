@@ -1,4 +1,4 @@
-Work in progress by Thush
+**DONE by Thush**
 ```
 Router#sh ipv6 protocols
 IPv6 Routing Protocol is "connected"
