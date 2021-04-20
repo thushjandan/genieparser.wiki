@@ -1,0 +1,36 @@
+```
+lon-edge#show bgp all     
+For address family: IPv4 Unicast
+
+
+For address family: IPv6 Unicast
+
+BGP table version is 5, local router ID is 10.254.254.0
+Status codes: s suppressed, d damped, h history, * valid, > best, i - internal, 
+              r RIB-failure, S Stale, m multipath, b backup-path, f RT-Filter, 
+              x best-external, a additional-path, c RIB-compressed, 
+              t secondary path, 
+Origin codes: i - IGP, e - EGP, ? - incomplete
+RPKI validation codes: V valid, I invalid, N Not found
+
+     Network          Next Hop            Metric LocPrf Weight Path
+ *>   ::/0             ::                       0         32768 i
+ *>   2001:DB8:CAFE::/48
+                       2001:DB8:FACE:101:ECD:E9FF:FE4F:6801
+                                                0             0 206618 64512 i
+ *                     2001:DB8:FACE:101:ECD:E9FF:FE34:3A01
+                                                0             0 206618 64512 i
+ *>   2001:4860:4860::8844/128
+                       ::                       0         32768 i
+ *>   2001:4860:4860::8888/128
+                       ::                       0         32768 i
+
+For address family: IPv4 Multicast
+
+
+For address family: L2VPN E-VPN
+
+
+For address family: MVPNv4 Unicast
+```
+
