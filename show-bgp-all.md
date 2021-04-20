@@ -36,75 +36,74 @@ For address family: MVPNv4 Unicast
 
 ```
 {
-{
-"parsed":{
-"vrf":{
-"default":{
-"address_family":{
-"ipv6 unicast":{
-"routes":{
-"2001:4860:4860::8844/128":{
-"index":{
-"1":{
-"metric":0,
-"next_hop":"::",
-"origin_codes":"i",
-"status_codes":"*>",
-"weight":32768
-}
-}
-},
-"2001:4860:4860::8888/128":{
-"index":{
-"1":{
-"metric":0,
-"next_hop":"::",
-"origin_codes":"i",
-"status_codes":"*>",
-"weight":32768
-}
-}
-},
-"2001:DB8:FACE:101:ECD:E9FF:FE34:3A01":{
-"index":{
-"1":{
-"localpref":0,
-"next_hop":"0",
-"origin_codes":"i",
-"path":"64512",
-"status_codes":"*",
-"weight":206618
-}
-}
-},
-"2001:DB8:FACE:101:ECD:E9FF:FE4F:6801":{
-"index":{
-"1":{
-"localpref":0,
-"next_hop":"0",
-"origin_codes":"i",
-"path":"64512",
-"status_codes":"*>",
-"weight":206618
-}
-}
-},
-"::/0":{
-"index":{
-"1":{
-"metric":0,
-"next_hop":"::",
-"origin_codes":"i",
-"status_codes":"*>",
-"weight":32768
-}
-}
-}
-}
-}
-}
-}
-}
-}
+  "parsed": {
+    "vrf": {
+      "default": {
+        "address_family": {
+          "ipv6 unicast": {
+            "routes": {
+              "2001:4860:4860::8844/128": {
+                "index": {
+                  "1": {
+                    "metric": 0,
+                    "next_hop": "::",
+                    "origin_codes": "i",
+                    "status_codes": "*>",
+                    "weight": 32768
+                  }
+                }
+              },
+              "2001:4860:4860::8888/128": {
+                "index": {
+                  "1": {
+                    "metric": 0,
+                    "next_hop": "::",
+                    "origin_codes": "i",
+                    "status_codes": "*>",
+                    "weight": 32768
+                  }
+                }
+              },
+              "2001:DB8:FACE:101:ECD:E9FF:FE34:3A01": {
+                "index": {
+                  "1": {
+                    "localpref": 0,
+                    "next_hop": "0",
+                    "origin_codes": "i",
+                    "path": "64512",
+                    "status_codes": "*",
+                    "weight": 206618
+                  }
+                }
+              },
+              "2001:DB8:FACE:101:ECD:E9FF:FE4F:6801": {
+                "index": {
+                  "1": {
+                    "localpref": 0,
+                    "next_hop": "0",
+                    "origin_codes": "i",
+                    "path": "64512",
+                    "status_codes": "*>",
+                    "weight": 206618
+                  }
+                }
+              },
+              "::/0": {
+                "index": {
+                  "1": {
+                    "metric": 0,
+                    "next_hop": "::",
+                    "origin_codes": "i",
+                    "status_codes": "*>",
+                    "weight": 32768
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
 }
 ```
